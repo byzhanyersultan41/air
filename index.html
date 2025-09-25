@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BZHN Air — Авиакомпания</title>
+  <style>
+    :root{--accent:#0366d6;--bg:#f6f8fb;--card:#fff;--muted:#6b7280}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:#111;line-height:1.5}
+    header{background:var(--card);box-shadow:0 2px 6px rgba(0,0,0,0.05);position:sticky;top:0;z-index:10}
+    nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:12px 20px}
+    nav h1{font-size:20px;color:var(--accent)}
+    nav ul{display:flex;list-style:none;gap:20px}
+    nav a{text-decoration:none;color:#111;font-weight:500;transition:color 0.3s}
+    nav a:hover{color:var(--accent)}
+
+    .hero{background:url('https://picsum.photos/1600/600?blur=2') center/cover no-repeat;
+      color:white;text-align:center;padding:100px 20px}
+    .hero h2{font-size:40px;margin-bottom:16px}
+    .hero p{font-size:18px;margin-bottom:20px}
+    .hero button{background:var(--accent);color:white;border:0;padding:14px 28px;
+      font-size:16px;border-radius:8px;cursor:pointer;transition:all 0.3s}
+    .hero button:hover{background:#024cb3;transform:scale(1.05)}
+
+    .container{max-width:1100px;margin:auto;padding:40px 20px}
+    .section-title{text-align:center;font-size:26px;margin-bottom:24px}
+
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .card{background:var(--card);border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.06);
+      padding:20px;transition:transform 0.3s, box-shadow 0.3s}
+    .card:hover{transform:translateY(-5px);box-shadow:0 8px 20px rgba(0,0,0,0.12)}
+    .card img{width:100%;border-radius:10px;margin-bottom:12px}
+    .card h3{margin-bottom:8px}
+
+    footer{background:#1f2937;color:#d1d5db;padding:30px 20px;margin-top:40px;text-align:center;font-size:14px}
+    footer a{color:var(--accent);text-decoration:none}
+    footer a:hover{text-decoration:underline}
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>BZHN Air</h1>
+    <ul>
+      <li><a href="#routes">Маршруты</a></li>
+      <li><a href="#about">О нас</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Летаем вместе с BZHN Air</h2>
+  <p>Быстро, удобно и безопасно ✈️</p>
+  <button>Купить билет</button>
+</section>
+
+<div class="container" id="routes">
+  <h2 class="section-title">Популярные направления</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://picsum.photos/400/250?1" alt="Москва">
+      <h3>Алматы → Москва</h3>
+      <p>Ежедневные прямые рейсы</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/400/250?2" alt="Стамбул">
+      <h3>Алматы → Стамбул</h3>
+      <p>Комфортные перелёты 3 раза в неделю</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/400/250?3" alt="Дубай">
+      <h3>Алматы → Дубай</h3>
+      <p>Популярное направление для отдыха</p>
+    </div>
+  </div>
+</div>
+
+<div class="container" id="about">
+  <h2 class="section-title">О компании</h2>
+  <p style="text-align:center;max-width:700px;margin:auto">
+    BZHN Air — современная авиакомпания, предлагающая удобные перелёты по Казахстану и за его пределами.
+    Мы заботимся о комфорте и безопасности пассажиров, предоставляем доступные цены и высокий уровень сервиса.
+  </p>
+</div>
+
+<footer id="contacts">
+  <p>© 2025 BZHN Air. Все права защищены.</p>
+  <p>Телефон: +7 (700) 123-45-67 | Email: <a href="mailto:info@bzhn.kz">info@bzhn.kz</a></p>
+</footer>
+
+</body>
+</html>
